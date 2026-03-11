@@ -1,14 +1,36 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
+  <title>News Pinner</title>
   <link href='/style.css' rel='stylesheet'>
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
+
+  <header>
+    <h1>News Pinner</h1>
+  </header>
+
+  <main>
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="Enter a keyword to pin...">
+      <span id="pinButton" class="pin-button">📌</span>
+    </div>
+
+    <div id="pinnedKeywordsContainer">
+      <h2>Pinned Keywords</h2>
+      <div id="pinnedKeywords"></div>
+    </div>
+
+    <div id="newsContainer">
+      <h2>Pinned News</h2>
+      <div id="newsResults">
+        <!-- News articles will be displayed here -->
+      </div>
+    </div>
+  </main>
+
   <script defer type="text/javascript" src="/main.js"></script>
 </body>
 </html>
